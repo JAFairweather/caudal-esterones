@@ -87,6 +87,8 @@ header{background:var(--ck-deep) url("data:image/svg+xml,%3Csvg xmlns='http://ww
 .ck-strip .pl{font-weight:700;color:var(--ink);margin-right:6px}
 .ck-strip span.f{padding:3px 8px;border-radius:6px;background:var(--bg);border:1px solid var(--line)}.ck-strip b{color:var(--ink)}
 .ck-foot{border-top:4px solid var(--ck-accent);background:var(--ck-deep);color:#ffffffd9;padding:18px max(4vw,16px);display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font:400 14px "Source Sans 3",sans-serif}
+/* long values in number cells must wrap, or the table runs off the page */
+.t td.n{white-space:normal;min-width:10em;max-width:26em}
 .ck-foot a{color:#fff}.ck-foot svg{width:20px;height:20px;flex:none}
 </style><!--ck:end-->
 </head>
